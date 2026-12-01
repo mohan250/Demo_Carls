@@ -1,0 +1,36 @@
+<virtual-user errorPolicy="DO_NOTHING"
+    failedAssertionPolicy="DO_NOTHING" slaProfileEnabled="false"
+    type="LEGACY" uid="demo_jpet_regur">
+    <init-container element-number="1" execution-type="0" pacingEnd="0"
+        pacingMode="MODE_NO_PACING" pacingStart="0" pacingValue="0"
+        slaProfileEnabled="false" weightsEnabled="false">
+        <description>Elements executed once when the Virtual User starts.</description>
+        <weighted-embedded-action uid="39f1539d-b664-4e43-8375-2ae4344807c5"/>
+        <weighted-embedded-action uid="6267455a-b6ac-44da-80e1-ddcb20668ebe"/>
+        <weighted-embedded-action uid="ef5d41d5-3a12-4aaf-9002-cebde2e31fc5"/>
+    </init-container>
+    <actions-container clearUserIterationDataMode="AUTO"
+        element-number="1" execution-type="0" pacingEnd="0"
+        pacingMode="MODE_NO_PACING" pacingStart="0" pacingValue="0"
+        slaProfileEnabled="false" weightsEnabled="false">
+        <description>Elements repeated until the Virtual User stops.</description>
+        <weighted-embedded-action uid="206ad47f-2926-42b7-a922-a810381416f5"/>
+        <weighted-embedded-action uid="2dc79f20-c7e5-4933-8f96-bed5e8935365"/>
+        <weighted-embedded-action uid="14e36973-272e-4f27-a315-c75fc5a3e942"/>
+        <weighted-embedded-action uid="3e51f32c-ec10-4358-9008-c0cae8584626"/>
+        <weighted-embedded-action uid="3d51571f-57ab-4809-86df-540e969571ca"/>
+        <weighted-embedded-action uid="7b4a4c54-9538-4818-9983-cb761f70536d"/>
+        <weighted-embedded-action uid="ef2672a1-3236-452d-8821-5c65f4eb7272"/>
+        <weighted-embedded-action uid="f9e2e3a5-c1b8-4263-adbf-8ffc1cb4d074"/>
+        <weighted-embedded-action uid="201b047b-1ace-444b-a265-7d6ef942eb17"/>
+    </actions-container>
+    <end-container element-number="1" execution-type="0" pacingEnd="0"
+        pacingMode="MODE_NO_PACING" pacingStart="0" pacingValue="0"
+        slaProfileEnabled="false" weightsEnabled="false">
+        <description>Elements executed before the Virtual User stops.</description>
+        <weighted-embedded-action uid="08057118-47b2-4f75-a19c-092a018e10f8"/>
+    </end-container>
+    <thinktime-policy thinkTimeMode="MODE_SIMPLE_THINK_TIME"
+        thinktimeFactorValue="100" thinktimePolicy="0"
+        thinktimeRangeValue="0" thinktimeValue="5000"/>
+</virtual-user>

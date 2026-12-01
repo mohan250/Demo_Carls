@@ -1,0 +1,69 @@
+<http-page executeResourcesDynamically="false"
+    forceEncodingForDynamicResources="false"
+    name="/jpetstore/shop/signon.shtml" playRequestsSequentially="false"
+    recordedArtifactZipFileName="team/vus/demo_jpet1/%resources%/recorded-artifacts/067e3280-1c19-4b38-8a43-95246a281ee8.zip"
+    slaProfileEnabled="false" thinkTime="5917"
+    thinkTimeMode="MODE_SIMPLE_THINK_TIME" thinkTimeRangeEnd=""
+    thinkTimeRangeStart="" uid="067e3280-1c19-4b38-8a43-95246a281ee8">
+    <embedded-action>ff0ae61d-c6ba-415a-aa2f-2e4332ab8dc0</embedded-action>
+    <screenshotFileDescription>recorded-screenshots/sc_953714c6-8fb8-4752-9a94-26cddf77cf9a.jpg</screenshotFileDescription>
+</http-page>
+<http-action actionType="1" contentType="text/html;charset=ISO-8859-1"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="POST" name="/jpetstore/shop/signon.shtml"
+    path="/jpetstore/shop/signon.shtml" postCharset="iso-8859-1"
+    postType="1"
+    recordedArtifactZipFileName="team/vus/demo_jpet1/%resources%/recorded-artifacts/067e3280-1c19-4b38-8a43-95246a281ee8.zip"
+    recordedResponseCode="200"
+    refererUid="fd7f6e20-1e9b-4238-a150-0f646951bf12"
+    responseSize="6530" serverUid="tri-hc2rcc4"
+    slaProfileEnabled="false" uid="ff0ae61d-c6ba-415a-aa2f-2e4332ab8dc0" useKeepAlive="false">
+    <binaryPostContentBase64><![CDATA[dXNlcm5hbWU9ajJlZSZwYXNzd29yZD0ke0F1dG9QYXNzd29yZF8yfSZ4PTE4Jnk9MTE=]]></binaryPostContentBase64>
+    <responsePageFileDescription>recorded-responses/res_8010570d-76c4-4822-b6b9-4269d6528ea3.html</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_8010570d-76c4-4822-b6b9-4269d6528ea3.txt</requestContentFileDescription>
+    <variable-extractor assertionOnNoMatch="true"
+        defaultValue="&lt;NOT FOUND>" displayMode="0"
+        endsWithSimple="&quot;>" extractFromVarNameAdv=""
+        extractFromVarNameSimple="" extractType="5" extractTypeAdv="0"
+        extractTypeSimple="5" matchNumber="1" matchNumberAdv="1"
+        matchNumberSimple="1" name="categoryID"
+        refererUid="ff0ae61d-c6ba-415a-aa2f-2e4332ab8dc0"
+        regExp="Category\.shtml\?categoryId=FISH&amp;id=(.*?)&quot;>"
+        regExpAdv="" setDefaultValue="true"
+        startsWithSimple="Category.shtml?categoryId=FISH&amp;id="
+        template="$1$" templateAdv="$1$"
+        uid="c26828b5-b15c-47a1-898f-765477340bb7" xpath="">
+        <variable-extractor-group extract="true" occurs="1" pattern="" type="4"/>
+    </variable-extractor>
+    <parameter encodeName="true" encodeValue="true" name="username"
+        recordRawValue="j2ee" separator="=" value="j2ee" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true" name="password"
+        recordRawValue="${AutoPassword_2}" separator="="
+        value="${AutoPassword_2}" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true" name="x"
+        recordRawValue="18" separator="=" value="18" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true" name="y"
+        recordRawValue="11" separator="=" value="11" valueMode="USE_VALUE"/>
+    <header name="Accept" value="text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7"/>
+    <header name="Accept-Encoding" value="gzip, deflate"/>
+    <header name="Accept-Language" value="en-US,en;q=0.9"/>
+    <header name="Cache-Control" value="max-age=0"/>
+    <header name="Content-Type" value="application/x-www-form-urlencoded"/>
+    <header name="Cookie" value="JSESSIONID=B80562150EED7289B726ED39DA033D4A"/>
+    <header name="Host" value="tri-hc2rcc4:8080"/>
+    <header name="Origin" value="http://tri-hc2rcc4:8080"/>
+    <header name="Proxy-Connection" value="keep-alive"/>
+    <header name="Referer" value="http://tri-hc2rcc4:8080/jpetstore/shop/signonForm.shtml;jsessionid=B80562150EED7289B726ED39DA033D4A"/>
+    <header name="Upgrade-Insecure-Requests" value="1"/>
+    <header name="User-Agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/1.1 200 OK&#xd;
+Server: Apache-Coyote/1.1&#xd;
+Content-Type: text/html;charset=ISO-8859-1&#xd;
+Content-Length: 6530&#xd;
+Date: Tue, 27 Oct 2026 11:57:22 GMT</responseHeaders>
+    <record-html-infos extractorName="accountBean"
+        extractorOccurence="2" extractorRegExp="false" htmlType="2"/>
+</http-action>

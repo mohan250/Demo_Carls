@@ -1,0 +1,6 @@
+<basic-logical-action-container element-number="1" execution-type="0"
+    name="click product" pacingEnd="0" pacingMode="MODE_NO_PACING"
+    pacingStart="0" pacingValue="0" slaProfileEnabled="false"
+    uid="14e36973-272e-4f27-a315-c75fc5a3e942" weightsEnabled="false">
+    <weighted-embedded-action uid="f1192ef8-c9c5-4f14-bf84-d5f58ef63505"/>
+</basic-logical-action-container>

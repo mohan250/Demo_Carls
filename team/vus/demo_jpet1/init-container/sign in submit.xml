@@ -1,0 +1,6 @@
+<basic-logical-action-container element-number="1" execution-type="0"
+    name="sign in submit" pacingEnd="0" pacingMode="MODE_NO_PACING"
+    pacingStart="0" pacingValue="0" slaProfileEnabled="false"
+    uid="9129e3c3-6e63-4f7e-932f-d1127e779f29" weightsEnabled="false">
+    <weighted-embedded-action uid="067e3280-1c19-4b38-8a43-95246a281ee8"/>
+</basic-logical-action-container>

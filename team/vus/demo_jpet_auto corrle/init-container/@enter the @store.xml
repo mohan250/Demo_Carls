@@ -1,0 +1,6 @@
+<basic-logical-action-container element-number="1" execution-type="0"
+    name="Enter the Store" pacingEnd="0" pacingMode="MODE_NO_PACING"
+    pacingStart="0" pacingValue="0" slaProfileEnabled="false"
+    uid="2999ee50-db8b-4143-81ea-00a700dcff14" weightsEnabled="false">
+    <weighted-embedded-action uid="f980fbbb-c50a-447a-a022-f756d67bcf44"/>
+</basic-logical-action-container>

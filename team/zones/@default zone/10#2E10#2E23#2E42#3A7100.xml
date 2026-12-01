@@ -1,0 +1,6 @@
+<lg-host browserBasedSupport="false" citrixSupport="false"
+    hostname="10.10.23.42:7100" loadWeight="1" sapSupport="false"
+    standalone="false" supportWANEmulation="false"
+    uid="f8411c4b-667b-4744-bc8b-fb4c704c6627" version="">
+    <!--****** LG NETWORK INTERFACES ******-->
+</lg-host>

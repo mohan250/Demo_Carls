@@ -1,0 +1,6 @@
+<basic-logical-action-container element-number="1" execution-type="0"
+    name="payment submit" pacingEnd="0" pacingMode="MODE_NO_PACING"
+    pacingStart="0" pacingValue="0" slaProfileEnabled="false"
+    uid="f9e2e3a5-c1b8-4263-adbf-8ffc1cb4d074" weightsEnabled="false">
+    <weighted-embedded-action uid="36097cb1-6ab7-4e3d-b334-ddaa02ba68c1"/>
+</basic-logical-action-container>

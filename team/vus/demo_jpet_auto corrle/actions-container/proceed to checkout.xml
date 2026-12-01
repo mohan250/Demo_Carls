@@ -1,0 +1,6 @@
+<basic-logical-action-container element-number="1" execution-type="0"
+    name="proceed to checkout" pacingEnd="0" pacingMode="MODE_NO_PACING"
+    pacingStart="0" pacingValue="0" slaProfileEnabled="false"
+    uid="ebe3334b-62ba-4ce5-855e-2436913ce91e" weightsEnabled="false">
+    <weighted-embedded-action uid="aef8f606-8daa-46e3-a0fb-812a141ce828"/>
+</basic-logical-action-container>

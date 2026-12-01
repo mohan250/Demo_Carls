@@ -1,0 +1,44 @@
+<http-page executeResourcesDynamically="false"
+    forceEncodingForDynamicResources="false"
+    name="/jpetstore/shop/viewProduct.shtml"
+    playRequestsSequentially="false"
+    recordedArtifactZipFileName="team/vus/demo_jpet/%resources%/recorded-artifacts/a366d2f6-99d7-4143-9daa-a93558ccc729.zip"
+    slaProfileEnabled="false" thinkTime="0"
+    thinkTimeMode="MODE_SIMPLE_THINK_TIME" thinkTimeRangeEnd=""
+    thinkTimeRangeStart="" uid="a366d2f6-99d7-4143-9daa-a93558ccc729">
+    <embedded-action>62807fd6-debd-4f5c-9653-a64fa725f6ed</embedded-action>
+    <screenshotFileDescription>recorded-screenshots/sc_a366d2f6-99d7-4143-9daa-a93558ccc729.jpg</screenshotFileDescription>
+</http-page>
+<http-action actionType="1" contentType="text/html;charset=ISO-8859-1"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/jpetstore/shop/viewProduct.shtml"
+    path="/jpetstore/shop/viewProduct.shtml" postType="6"
+    recordedArtifactZipFileName="team/vus/demo_jpet/%resources%/recorded-artifacts/a366d2f6-99d7-4143-9daa-a93558ccc729.zip"
+    recordedResponseCode="200"
+    refererUid="c5ef3203-69b6-48ad-8932-59921592bd70"
+    responseSize="3920" serverUid="tri-hc2rcc4"
+    slaProfileEnabled="false" uid="62807fd6-debd-4f5c-9653-a64fa725f6ed" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_62807fd6-debd-4f5c-9653-a64fa725f6ed.html</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_62807fd6-debd-4f5c-9653-a64fa725f6ed.txt</requestContentFileDescription>
+    <parameter encodeName="true" encodeValue="true" name="productId"
+        recordRawValue="FI-FW-01" separator="=" value="FI-FW-01" valueMode="USE_VALUE"/>
+    <header name="Accept" value="text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7"/>
+    <header name="Accept-Encoding" value="gzip, deflate"/>
+    <header name="Accept-Language" value="en-US,en;q=0.9"/>
+    <header name="Cookie" value="JSESSIONID=479125A375784A830A8345861E7D16E9"/>
+    <header name="Host" value="tri-hc2rcc4:8080"/>
+    <header name="Proxy-Connection" value="keep-alive"/>
+    <header name="Referer" value="http://tri-hc2rcc4:8080/jpetstore/shop/viewCategory.shtml?categoryId=FISH&amp;id=1793101654244"/>
+    <header name="Upgrade-Insecure-Requests" value="1"/>
+    <header name="User-Agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/1.1 200 OK&#xd;
+Server: Apache-Coyote/1.1&#xd;
+Content-Type: text/html;charset=ISO-8859-1&#xd;
+Content-Length: 3920&#xd;
+Date: Tue, 27 Oct 2026 11:47:40 GMT</responseHeaders>
+    <record-html-infos extractorContent="FI-FW-01"
+        extractorOccurence="11" extractorRegExp="false" htmlType="1"/>
+</http-action>

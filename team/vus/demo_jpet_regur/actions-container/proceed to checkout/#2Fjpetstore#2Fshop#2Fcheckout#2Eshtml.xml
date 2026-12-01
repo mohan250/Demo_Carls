@@ -1,0 +1,40 @@
+<http-page executeResourcesDynamically="false"
+    forceEncodingForDynamicResources="false"
+    name="/jpetstore/shop/checkout.shtml"
+    playRequestsSequentially="false"
+    recordedArtifactZipFileName="team/vus/demo_jpet_regur/%resources%/recorded-artifacts/446ea322-935a-431c-a5d9-7c677e920515.zip"
+    slaProfileEnabled="false" thinkTime="8376"
+    thinkTimeMode="MODE_SIMPLE_THINK_TIME" thinkTimeRangeEnd=""
+    thinkTimeRangeStart="" uid="446ea322-935a-431c-a5d9-7c677e920515">
+    <embedded-action>b1d622a6-adbe-4a09-9873-8f5fb28e3560</embedded-action>
+    <screenshotFileDescription>recorded-screenshots/sc_446ea322-935a-431c-a5d9-7c677e920515.jpg</screenshotFileDescription>
+</http-page>
+<http-action actionType="1" contentType="text/html;charset=ISO-8859-1"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/jpetstore/shop/checkout.shtml"
+    path="/jpetstore/shop/checkout.shtml" postType="6"
+    recordedArtifactZipFileName="team/vus/demo_jpet_regur/%resources%/recorded-artifacts/446ea322-935a-431c-a5d9-7c677e920515.zip"
+    recordedResponseCode="200" responseSize="4203"
+    serverUid="tri-hc2rcc4" slaProfileEnabled="false"
+    uid="b1d622a6-adbe-4a09-9873-8f5fb28e3560" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_b1d622a6-adbe-4a09-9873-8f5fb28e3560.html</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_b1d622a6-adbe-4a09-9873-8f5fb28e3560.txt</requestContentFileDescription>
+    <header name="Accept" value="text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7"/>
+    <header name="Accept-Encoding" value="gzip, deflate"/>
+    <header name="Accept-Language" value="en-US,en;q=0.9"/>
+    <header name="Cookie" value="JSESSIONID=B80562150EED7289B726ED39DA033D4A"/>
+    <header name="Host" value="tri-hc2rcc4:8080"/>
+    <header name="Proxy-Connection" value="keep-alive"/>
+    <header name="Referer" value="http://tri-hc2rcc4:8080/jpetstore/shop/addItemToCart.shtml?workingItemId=EST-21"/>
+    <header name="Upgrade-Insecure-Requests" value="1"/>
+    <header name="User-Agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/1.1 200 OK&#xd;
+Server: Apache-Coyote/1.1&#xd;
+Content-Type: text/html;charset=ISO-8859-1&#xd;
+Content-Length: 4203&#xd;
+Date: Tue, 27 Oct 2026 11:58:13 GMT</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>

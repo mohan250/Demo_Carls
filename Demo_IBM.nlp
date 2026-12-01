@@ -1,0 +1,16 @@
+# Project description file
+
+project.name=Demo_IBM
+project.version=8.10
+project.original.version=8.10
+product.name=NeoLoad
+product.original.name=NeoLoad
+ssh.trustUnknownHosts.MONITORS=false
+monitor.tls.insecure=false
+product.original.version=2025.3.0
+project.is-open-test-settings-after-upload=false
+project.id=146db9aa-2222-4bad-8d9c-06c1c2cc4dc7
+project.config.path=config.zip
+project.config.storage=ZIP
+team.server.enabled=true
+team.server.project=/mohan250/Demo_Carls.git
