@@ -1,0 +1,6 @@
+<basic-logical-action-container element-number="1" execution-type="0"
+    name="continue" pacingEnd="0" pacingMode="MODE_NO_PACING"
+    pacingStart="0" pacingValue="0" slaProfileEnabled="false"
+    uid="57d8eeeb-0ce1-4527-a2d2-95c260139b15" weightsEnabled="false">
+    <weighted-embedded-action uid="3a1348ac-d627-47bf-abb4-319a0997fcd1"/>
+</basic-logical-action-container>

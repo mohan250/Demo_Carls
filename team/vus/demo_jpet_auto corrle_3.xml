@@ -1,0 +1,35 @@
+<virtual-user errorPolicy="DO_NOTHING"
+    failedAssertionPolicy="DO_NOTHING" slaProfileEnabled="false"
+    type="LEGACY" uid="demo_jpet_auto corrle_3">
+    <init-container element-number="1" execution-type="0" pacingEnd="0"
+        pacingMode="MODE_NO_PACING" pacingStart="0" pacingValue="0"
+        slaProfileEnabled="false" weightsEnabled="false">
+        <description>Elements executed once when the Virtual User starts.</description>
+        <weighted-embedded-action uid="9da6c8b4-3881-432b-865b-285be9e21234"/>
+        <weighted-embedded-action uid="e38cc552-bce1-4e24-9cc7-26aa68a96441"/>
+        <weighted-embedded-action uid="e23d890a-eb55-4e9b-a31b-5af8316d30dd"/>
+    </init-container>
+    <actions-container clearUserIterationDataMode="AUTO"
+        element-number="1" execution-type="0" pacingEnd="0"
+        pacingMode="MODE_NO_PACING" pacingStart="0" pacingValue="0"
+        slaProfileEnabled="false" weightsEnabled="false">
+        <description>Elements repeated until the Virtual User stops.</description>
+        <weighted-embedded-action uid="b434b30e-0b51-49f4-8f57-decaa8a71e60"/>
+        <weighted-embedded-action uid="3e41f3b3-2de3-4dfc-8f2e-28dcfe6d1ffa"/>
+        <weighted-embedded-action uid="29bebafc-7870-4318-b639-be54bccd58e7"/>
+        <weighted-embedded-action uid="310c189c-763d-4ee1-95de-baf13d6c3c7f"/>
+        <weighted-embedded-action uid="e9d9c55a-dcaa-4753-b940-a2815103338a"/>
+        <weighted-embedded-action uid="57d8eeeb-0ce1-4527-a2d2-95c260139b15"/>
+        <weighted-embedded-action uid="52e89e16-af22-420a-b17a-2e6713e23274"/>
+        <weighted-embedded-action uid="3452a96d-7c45-43c2-b644-a1d3ee4eb44b"/>
+    </actions-container>
+    <end-container element-number="1" execution-type="0" pacingEnd="0"
+        pacingMode="MODE_NO_PACING" pacingStart="0" pacingValue="0"
+        slaProfileEnabled="false" weightsEnabled="false">
+        <description>Elements executed before the Virtual User stops.</description>
+        <weighted-embedded-action uid="76c06253-fd87-4639-8ddc-7035376d6e89"/>
+    </end-container>
+    <thinktime-policy thinkTimeMode="MODE_SIMPLE_THINK_TIME"
+        thinktimeFactorValue="100" thinktimePolicy="0"
+        thinktimeRangeValue="0" thinktimeValue="5000"/>
+</virtual-user>
